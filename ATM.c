@@ -5,10 +5,10 @@ int main() {
     int ans;
     float money = 0.0;
 
-    // Try to open the file and read the balance
+    //Open the file and read the balance
     FILE *file = fopen("balance.txt", "r");
     if (file != NULL) {
-        fscanf(file, "%f", &money);  // Read the balance from the file
+        fscanf(file, "%f", &money);  
         fclose(file);
     } else {
         // If file doesn't exist, initialize balance to 0
@@ -65,3 +65,4 @@ int main() {
 
     return 0;
 }
+
